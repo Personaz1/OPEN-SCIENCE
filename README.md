@@ -34,3 +34,8 @@ No claimed original theorem or formally verified proof is included in this initi
 - [Optimization Problems](https://teorth.github.io/optimizationproblems/)
 
 License and contribution licensing policy are pending maintainer selection.
+
+## Updates
+
+- [2026-12-14 research intake](research/sources/2026-12-14.md)
+- [Exact modular sieve experiment](research/002-powerful-sieve.md)

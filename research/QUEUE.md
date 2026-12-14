@@ -10,3 +10,5 @@
 Priority: mathematical utility, independent verifiability, low cost, and reproducibility.
 
 Before any submission, confirm the problem's current status and exact statement with primary sources.
+
+2026-12-14: source intake recorded. Experiment 002 excludes 97,489 of 100,000 exponents for the + variant of Erdős 936; 2,511 remain unclassified by this sieve. Next: prior-art comparison and cyclotomic-factor certificates.

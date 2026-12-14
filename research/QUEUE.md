@@ -16,3 +16,5 @@ Before any submission, confirm the problem's current status and exact statement 
 2026-12-14: EUREKA now has priority. E01 derives an exact entanglement threshold with asymmetric dephasing. Next: compare with recent witness literature and identify a tractable extension. Erdős 936 is paused.
 
 EUREKA E02: gravity-control objective; scalar shell energy bound and literature intake. Next: solve coupled spherical constraints and review observational bounds.
+
+EUREKA E03: exact time-symmetric Einstein-scalar constraint, profile-independent compactness bound, and explicit static-source-free obstruction. Next: matter-frame observables and physically admissible sources.

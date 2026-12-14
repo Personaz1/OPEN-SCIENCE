@@ -22,3 +22,5 @@ The recent preprint addresses related witness questions; novelty of E01 is not e
 
 - [E02: scalar gradient energy bound](E02-gravity-control-bound.md)
 - [November–December literature intake](SOURCES-2026-12-14.md)
+
+- [E03: nonlinear initial-data constraint and compactness bound](E03-nonlinear-constraint.md)

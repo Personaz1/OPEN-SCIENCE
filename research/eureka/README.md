@@ -17,3 +17,8 @@ Relevant foundations:
 - Testing non-classical gravitational phase dynamics under strong dephasing (2026), https://arxiv.org/abs/2611.12229
 
 The recent preprint addresses related witness questions; novelty of E01 is not established. Next: compare exact assumptions and results in that literature, then extend the model only when a genuine gap is identified.
+
+## Gravity engineering
+
+- [E02: scalar gradient energy bound](E02-gravity-control-bound.md)
+- [November–December literature intake](SOURCES-2026-12-14.md)

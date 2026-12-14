@@ -39,3 +39,5 @@ License and contribution licensing policy are pending maintainer selection.
 
 - [2026-12-14 research intake](research/sources/2026-12-14.md)
 - [Exact modular sieve experiment](research/002-powerful-sieve.md)
+
+- [EUREKA: quantum gravity research](research/eureka/README.md)
